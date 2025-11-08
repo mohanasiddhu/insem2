@@ -1,0 +1,10 @@
+import { myServiceFunction } from '../service/index';
+
+describe('Main Service Tests', () => {
+    test('should return expected result from myServiceFunction', () => {
+        const result = myServiceFunction();
+        expect(result).toBe('expected result'); // Replace with actual expected result
+    });
+
+    // Add more test cases as needed
+});

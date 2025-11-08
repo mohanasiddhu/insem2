@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/app/src
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile.build
+    volumes:
+      - ./src:/app/src
+    command: ["npm", "test"]

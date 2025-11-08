@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: online-ticket-booking:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+    volumes:
+      - ./:/app:cached
+      - /app/node_modules
+    command: sh -lc "npm install && npm run dev || npm start"
+    # add depends_on for db services if needed

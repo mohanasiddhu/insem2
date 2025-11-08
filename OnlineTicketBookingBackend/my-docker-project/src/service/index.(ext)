@@ -1,0 +1,14 @@
+export function exampleFunction() {
+    // Core functionality of the service
+    return "Hello, World!";
+}
+
+export class ExampleService {
+    constructor() {
+        this.message = "Service is running";
+    }
+
+    getMessage() {
+        return this.message;
+    }
+}
